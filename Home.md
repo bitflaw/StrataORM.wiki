@@ -7,9 +7,9 @@ As of now, it only supports PostgreSQL but plans to add support for more databas
 ## Contents
 - [Getting Started](https://github.com/bitflaw/StrataORM/blob/master/README.md)
 - [Data Type Classes](Datatypes)
-- [Model Definitions](modeldefinitions)
+- [Model Definitions](models)
 - [Migrations and Tracking Changes](Migrations)
-- [Insertion of Data](Data Inserts)
+- [Insertion of Data](Inserts)
 - [Querying Data](Querying)
 
 ---
